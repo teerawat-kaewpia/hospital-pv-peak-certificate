@@ -128,6 +128,7 @@ is byte-identical between runs (checked with two consecutive runs on 22 November
 | `tab_availability_monthly.csv` | `1b89ee675362b548e985ea2ac33692252d5db3ce4dc370a6cdc76b35c7078017` | added with steps 19b-19f, byte-identical in the AE_R43 rerun of 9 Dec 2026 |
 | `tab_battery_variants.csv` | `d0b26db0226b8fcfc6a18f5d73126b5859853494eedef71b9b5753e3972c8dc6` | yes |
 | `tab_bess.csv` | `bbce2e20b2e5683211b9b2c671ea4361c3f46cdd17f730e97b63de65764805c0` | yes |
+| `tab_bias_correction.csv` | `86650e7e6eec7a6acb46dd95c39d9d2a3427629c10bf2bbeddf528063b0f5f4a` | added 8 Dec 2026 (step 19g, rerun identical) |
 | `tab_bill_reconciliation.csv` | `8a9b727432dcd374f0cb1ddbd10daa9b67831b90c6244f73b8e72708ee8acbc1` | yes |
 | `tab_design_rule.csv` | `ad018ccc44812681ccc9eec52f18406d165205f77f5bdda5fc02b30e65cf2a61` | yes |
 | `tab_certificate_pairmean.csv` | `29611854d67035f9179d06e4263be000504b5845f37c4157e5fb6cc53aeba5a9` | new in step 19j (9 Dec 2026) |
