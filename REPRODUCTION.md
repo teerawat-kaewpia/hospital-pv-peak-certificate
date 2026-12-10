@@ -1,7 +1,7 @@
 # Reproduction checklist
 
 Code version: manuscript revision AE_R44 (Applied Energy submission), 9 December 2026. This version is published
-as release `v1.0-AE-submission` of the repository, which is the version cited in the manuscript. The SHA-256 checksums
+as release `v1.1-AE-submission` of the repository, which is the version cited in the manuscript. The SHA-256 checksums
 of the scripts below identify the code of that release and the code that produced the reference outputs.
 
 ## Levels of reproduction
