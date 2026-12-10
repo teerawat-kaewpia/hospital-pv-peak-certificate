@@ -1,0 +1,14 @@
+# input data and reference outputs are not published (available on request)
+/data/
+/reference_outputs/
+# outputs written by run_all.py to the repository root
+/*.pkl
+/*.csv
+/*.json
+/*.png
+/*.pdf
+/*.txt
+!/requirements.txt
+/figures_for_submission/
+__pycache__/
+.ipynb_checkpoints/

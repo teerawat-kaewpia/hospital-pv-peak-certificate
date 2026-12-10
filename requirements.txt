@@ -1,0 +1,9 @@
+# Versions used for the reference outputs (Windows 11, Python 3.13.7); see REPRODUCTION.md
+pandas==2.3.2
+numpy==2.3.3
+scipy==1.16.2
+pvlib==0.16.1
+statsmodels==0.14.5
+scikit-learn==1.7.2
+matplotlib==3.10.7
+holidays==0.107
