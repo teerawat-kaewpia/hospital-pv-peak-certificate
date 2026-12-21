@@ -3,8 +3,8 @@
 Analysis code for the article
 
 > T. Saengsuwan, C. Naunchan, N. Suttaduke, T. Kaewpia, *When rooftop PV cannot hold the peak: an exact
-> feasibility certificate and robust flexibility requirements for hospitals under warming*, manuscript prepared
-> for submission to Applied Energy (not yet published).
+> feasibility certificate and robust flexibility requirements for hospitals under warming*, manuscript submitted
+> for publication.
 
 The repository contains the complete Python analysis, numbered in the order of the calculation, for a 2.51 MWp,
 three-zone rooftop PV system at a public hospital in Chiang Rai, Thailand (3 March 2023 to 7 September 2026). With the
